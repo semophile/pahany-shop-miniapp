@@ -1,0 +1,22 @@
+[Unit]
+Description=Pahany Telegram Mini App
+After=network.target
+
+[Service]
+Type=simple
+User=pahany
+Group=pahany
+WorkingDirectory=/opt/pahany
+EnvironmentFile=/opt/pahany/.env
+ExecStart=/usr/local/bin/node /opt/pahany/.build/server/index.js
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/pahany/data
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

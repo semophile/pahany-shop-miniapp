@@ -1,0 +1,14 @@
+{
+  "name": "pahanistore_bot",
+  "private": true,
+  "devDependencies": {
+    "@tgcloud/cli": "^0.2.0"
+  },
+  "scripts": {
+    "deploy": "node scripts/deploy-guard.mjs",
+    "status": "tgcloud status",
+    "run": "tgcloud run",
+    "cloud:read": "node cloud.mjs"
+  },
+  "type": "module"
+}
